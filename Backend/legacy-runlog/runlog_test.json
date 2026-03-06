@@ -1,0 +1,10 @@
+﻿{
+  "runId": "test-run-0001",
+  "robloxUserId": 123456789,
+  "robloxName": "tester",
+  "result": "CLEAR",
+  "durationSec": 120,
+  "slot1": "A",
+  "slot2": "B",
+  "picksJson": "{\"picks\":[1,2,3]}"
+}

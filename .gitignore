@@ -1,0 +1,21 @@
+# Spring Boot
+build/
+.gradle/
+
+# Node
+node_modules/
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local config
+application-local.properties
+.env
